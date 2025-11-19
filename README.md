@@ -11,3 +11,8 @@ Learn how to:
 - Make parallel changes in different branches
 - Resolve merge conflicts
 - Merge a feature back into main
+
+
+
+Modification in main branch.
+This line was added directly in the main branch.
