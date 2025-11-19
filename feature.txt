@@ -1,0 +1,2 @@
+This is a new feature.
+We are adding a cool greeting feature!
